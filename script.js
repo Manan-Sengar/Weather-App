@@ -19,7 +19,7 @@ async function getWeather() {
     }
 
     try {
-        result.innerHTML = "Loading...";
+        result.innerHTML = "Fetching Weather Data...";
 
         const response = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=583960bc01554afd2987625394eb6f9f&units=metric`);
         const data = await response.json();
